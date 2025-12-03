@@ -1,0 +1,1 @@
+web: cd blogged && gunicorn blogged.wsgi:application --bind 0.0.0.0:$PORT
